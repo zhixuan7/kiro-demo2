@@ -1,0 +1,10 @@
+{
+  "name": "startup-pulse",
+  "private": true,
+  "workspaces": ["backend", "web"],
+  "scripts": {
+    "test": "npm run test --workspaces",
+    "typecheck": "npm run typecheck --workspaces",
+    "build": "npm run build --workspaces"
+  }
+}
